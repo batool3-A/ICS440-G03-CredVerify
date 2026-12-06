@@ -1,0 +1,21 @@
+{
+  "name": "ics440-g03",
+  "version": "1.0.0",
+  "description": "Academic credential verification on Sepolia",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "node test.cjs"
+  },
+  "keywords": [],
+  "author": "Batool Alawami",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "html5-qrcode": "^2.3.8",
+    "qrcode": "^1.5.4"
+  },
+  "overrides": {
+    "ws": "8.23.1"
+  }
+}
